@@ -29,6 +29,7 @@ Summary:
 Instructor: Fernando Gómez-Baquero
 
 Summary:
+
 Pre-reading: [Create a succinct value proposition: “Customer discovery” and the Customer Development Model](https://www.marsdd.com/mars-library/developing-your-value-proposition-an-overview-of-customer-discovery/)
 
 ## **April 26th:** Setting up Pilots, Alphas, and Betas
