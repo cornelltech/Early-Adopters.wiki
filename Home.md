@@ -12,6 +12,8 @@ Instructor: Aaron Holiday
 
 Summary:
 
+Pre-reading: Crossing the Chasm Chapter #2 - High Tech Marketing Enlightenment
+
 ## **April 17th:** Customer Discovery Introduction
 
 Instructor: Thatcher Bell
