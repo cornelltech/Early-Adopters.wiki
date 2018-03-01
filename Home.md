@@ -1,9 +1,11 @@
 Welcome to the Early-Adopters wiki!
 
-## **April 10th:** Introduction: Diffusion of innovation
+## **April 10th:** Introduction: Diffusion of innovations
 Instructor: Aaron Holiday
 
 Summary:
+
+Pre-reading: [Diffusion of innovations](https://en.wikipedia.org/wiki/Diffusion_of_innovations)
 
 ## **April 12th:** Unpacking Early Adopters
 Instructor: Aaron Holiday
