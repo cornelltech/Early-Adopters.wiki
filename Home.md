@@ -18,7 +18,7 @@ Pre-reading: Crossing the Chasm Chapter #2 - High Tech Marketing Enlightenment
 
 Instructor: Fernando Gómez-Baquero
 
-Summary: introduction to customer discovery and how to implement these methodologies into Startup Studio projects and spinout companies.
+Summary:
 
 ## **April 19th:** First Customers in Practice: Hear from Successful Founders
 Panel: TBA
