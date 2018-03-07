@@ -14,9 +14,9 @@ Summary: a deeper dive into who are early adopters and the role that they play i
 
 Pre-reading: Crossing the Chasm Chapter #2 - High Tech Marketing Enlightenment
 
-## **April 17th:** Customer Discovery Introduction
+## **April 17th:** Developing Early Adopters Engagement Strategy
 
-Instructor: Thatcher Bell
+Instructor: Fernando Gómez-Baquero
 
 Summary: introduction to customer discovery and how to implement these methodologies into Startup Studio projects and spinout companies.
 
@@ -25,10 +25,10 @@ Panel: TBA
 
 Summary: hear the early adopter stories of successful startup founders.
 
-## **April 24th:** Developing Value proposition: “Customer discovery” and the Customer Development Model
-Instructor: Fernando Gómez-Baquero
+## **April 24th:** Customer Discovery Introduction
+Instructor: Thatcher Bell
 
-Summary: customer discovery and acquisition strategies to apply in the field for Startup Studio projects and planned spinouts.
+Summary: 
 
 Pre-reading: [Create a succinct value proposition: “Customer discovery” and the Customer Development Model](https://www.marsdd.com/mars-library/developing-your-value-proposition-an-overview-of-customer-discovery/)
 
