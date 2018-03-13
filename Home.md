@@ -1,6 +1,6 @@
 Welcome to the Early-Adopters wiki!
 
-## **April 10th:** Introduction: Diffusion of innovations
+## **April 10th:** Introduction
 Instructor: Aaron Holiday
 
 Summary: introduction to the expectations and goals for the class followed by a discussion on innovation, diffusion, and cutting edge technologies.
