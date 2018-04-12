@@ -7,6 +7,8 @@ Summary: introduction to the expectations and goals for the class followed by a 
 
 Pre-reading: [Diffusion of innovations](https://en.wikipedia.org/wiki/Diffusion_of_innovations)
 
+**Slides: http://bit.ly/2JBqUKx**
+
 ## **April 12th:** Unpacking Early Adopters
 Instructor: Aaron Holiday
 
