@@ -16,6 +16,8 @@ Summary: a deeper dive into who are early adopters and the role that they play i
 
 Pre-reading: Crossing the Chasm Chapter #2 - High Tech Marketing Enlightenment
 
+**Slides: http://bit.ly/2GRCXl9**
+
 ## **April 17th:** Developing Early Adopters Engagement Strategy
 
 Instructor: Fernando Gómez-Baquero
