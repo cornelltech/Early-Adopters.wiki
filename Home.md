@@ -22,6 +22,8 @@ Pre-reading: Crossing the Chasm Chapter #2 - High Tech Marketing Enlightenment
 
 Instructor: Fernando Gómez-Baquero
 
+**Slides: http://bit.ly/2HUQVUD**
+
 Summary:
 
 ## **April 19th:** First Customers in Practice: Hear from Successful Founders
