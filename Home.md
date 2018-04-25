@@ -27,14 +27,14 @@ Instructor: Fernando Gómez-Baquero
 Summary:
 
 ## **April 19th:** First Customers in Practice: Hear from Successful Founders
-Panel: TBA
+Panel: Greg Brill and Ron Fisher
 
 Summary: hear the early adopter stories of successful startup founders.
 
 ## **April 24th:** Customer Discovery Introduction
 Instructor: Thatcher Bell
 
-Summary: 
+**Slides: https://drive.google.com/file/d/1UaRacIs-UbRXjTMObc6P38UdxfxRxs7N/view?usp=sharing**
 
 Pre-reading: [Create a succinct value proposition: “Customer discovery” and the Customer Development Model](https://www.marsdd.com/mars-library/developing-your-value-proposition-an-overview-of-customer-discovery/)
 
