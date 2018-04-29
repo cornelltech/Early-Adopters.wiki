@@ -43,6 +43,8 @@ Instructor: Aaron Holiday
 
 Summary: practical ways to go about running pilots, alpha test, and beta programs.
 
+[Slides](https://drive.google.com/file/d/1XU-YsYSwabR6AVRv5zdSw1sUt9VQEOPv/view?usp=sharing)
+
 ## **May 1st:** Legal Agreements for Early Customers
 Instructor: TBD - lawyers
 
