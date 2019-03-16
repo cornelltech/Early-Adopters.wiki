@@ -7,6 +7,8 @@ Summary: introduction to the expectations and goals for the class followed by a 
 
 Pre-reading: [Diffusion of innovations](https://en.wikipedia.org/wiki/Diffusion_of_innovations)
 
+**Team assignment:** http://bit.ly/2F97KeP (sit with your team for every class)
+ 
 **Slides: http://bit.ly/2JBqUKx**
 
 ## **March 21st:** Unpacking Early Adopters
