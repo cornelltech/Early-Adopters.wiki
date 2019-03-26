@@ -27,7 +27,7 @@ Instructor: Fernando Gómez-Baquero
 Summary:
 
 ## **March 28th:** First Customers in Practice: Hear from Successful Founders
-Panel: Greg Brill and Ron Fisher
+Panel: Ron Fisher
 
 Summary: hear the early adopter stories of successful startup founders.
 
