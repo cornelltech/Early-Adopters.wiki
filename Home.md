@@ -31,22 +31,22 @@ Panel: Ron Fisher
 
 Summary: hear the early adopter stories of successful startup founders.
 
-## **April 9th:** Customer Discovery Introduction
-Instructor: Thatcher Bell
-
-Pre-reading: [Create a succinct value proposition: “Customer discovery” and the Customer Development Model](https://www.marsdd.com/mars-library/developing-your-value-proposition-an-overview-of-customer-discovery/)
-
-## **April 11th:** Setting up Pilots, Alphas, and Betas
-Instructor: Aaron Holiday
-
-Summary: practical ways to go about running pilots, alpha test, and beta programs.
-
 ## **April 16th:** Legal Agreements for Early Customers
 Instructor: TBD - lawyers
 
 Summary: learn and access legal documents that will help on board real customers.
 
-## **April 18th:** Team Presentations: Value proposition, Customer Development Model, and Customer Acquisition Strategy
+## **April 18th:** Customer Discovery Introduction
+Instructor: Thatcher Bell
+
+Pre-reading: [Create a succinct value proposition: “Customer discovery” and the Customer Development Model](https://www.marsdd.com/mars-library/developing-your-value-proposition-an-overview-of-customer-discovery/)
+
+## **April 23th:** Setting up Pilots, Alphas, and Betas
+Instructor: Aaron Holiday
+
+Summary: practical ways to go about running pilots, alpha test, and beta programs.
+
+## **April 25th:** Team Presentations: Value proposition, Customer Development Model, and Customer Acquisition Strategy
 Instructors: Aaron Holiday, Fernando Gómez-Baquero, and Thatcher Bell
 
 Summary: each team will present their value proposition, customer development model, and customer acquisition strategy. The best team will have actual customers case studies from customers that were acquired during the semester.
