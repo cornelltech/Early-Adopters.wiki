@@ -51,7 +51,3 @@ Instructors: Aaron Holiday, Fernando Gómez-Baquero, and Thatcher Bell
 
 Summary: each team will present their value proposition, customer development model, and customer acquisition strategy. The best team will have actual customers case studies from customers that were acquired during the semester.
 
-## **April 23rd:** Live Critique of Best Strategies
-Instructor:
-
-Summary: teams will hear from the best team presentations again and detailed / live critique on how to improve the strategy.
