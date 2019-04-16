@@ -33,15 +33,17 @@ Panel: Ron Fisher
 
 Summary: hear the early adopter stories of successful startup founders.
 
-## **April 16th:** Legal Agreements for Early Customers
-Instructor: TBD - lawyers
-
-Summary: learn and access legal documents that will help on board real customers.
-
-## **April 18th:** Customer Discovery Introduction
+## **April 16th:** Customer Discovery Introduction
 Instructor: Thatcher Bell
 
 Pre-reading: [Create a succinct value proposition: “Customer discovery” and the Customer Development Model](https://www.marsdd.com/mars-library/developing-your-value-proposition-an-overview-of-customer-discovery/)
+
+**Slides: https://bit.ly/2IGhj74**
+
+## **April 18th:** Legal Agreements for Early Customers
+Instructor: TBD - lawyers
+
+Summary: learn and access legal documents that will help on board real customers.
 
 ## **April 23th:** Setting up Pilots, Alphas, and Betas
 Instructor: Aaron Holiday
