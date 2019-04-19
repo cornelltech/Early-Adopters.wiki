@@ -40,15 +40,15 @@ Pre-reading: [Create a succinct value proposition: “Customer discovery” and 
 
 **Slides: https://bit.ly/2IGhj74**
 
-## **April 18th:** Legal Agreements for Early Customers
-Instructor: TBD - lawyers
-
-Summary: learn and access legal documents that will help on board real customers.
-
-## **April 23th:** Setting up Pilots, Alphas, and Betas
+## **April 18th:** Setting up Pilots, Alphas, and Betas
 Instructor: Aaron Holiday
 
 Summary: practical ways to go about running pilots, alpha test, and beta programs.
+
+## **April 23th:** Legal Agreements for Early Customers
+Instructor: TBD
+
+Summary: learn and access legal documents that will help on board real customers.
 
 ## **April 25th:** Team Presentations: Value proposition, Customer Development Model, and Customer Acquisition Strategy
 Instructors: Aaron Holiday, Fernando Gómez-Baquero, and Thatcher Bell
