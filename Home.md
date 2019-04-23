@@ -45,8 +45,12 @@ Instructor: Aaron Holiday
 
 Summary: practical ways to go about running pilots, alpha test, and beta programs.
 
+**Slides: https://bit.ly/2GDtdgM**
+
 ## **April 23th:** Legal Agreements for Early Customers
 Instructor: TBD
+
+**Sample Legal Agreement Documents: https://bit.ly/2vfEXzy**
 
 Summary: learn and access legal documents that will help on board real customers.
 
