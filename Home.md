@@ -48,7 +48,7 @@ Summary: practical ways to go about running pilots, alpha test, and beta program
 **Slides: https://bit.ly/2GDtdgM**
 
 ## **April 23th:** Legal Agreements for Early Customers
-Instructor: TBD
+Instructor: Jeff Johnson
 
 **Sample Legal Agreement Documents: https://bit.ly/2vfEXzy**
 
